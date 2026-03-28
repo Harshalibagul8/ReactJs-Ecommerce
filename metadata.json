@@ -1,0 +1,5 @@
+{
+  "name": "SimpleShop",
+  "description": "A clean and simple e-commerce product explorer with global cart and category filtering.",
+  "requestFramePermissions": []
+}
